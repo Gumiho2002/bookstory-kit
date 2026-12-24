@@ -6,6 +6,27 @@ Toàn bộ "bộ não" dựng phim (quy tắc biên tập đã được khách d
 
 ---
 
+## ⚡ Cài tự động chỉ bằng 1 link duy nhất (Khuyên dùng)
+
+Người nhận **KHÔNG cần tự tải thủ công file Release `v1.0` riêng!** Chỉ cần dán đúng câu này vào **Antigravity / Claude Code / Codex / Cursor**:
+
+> **"Cài giúp mình trọn bộ BookStory từ link này: `https://github.com/hoangnm1802/bookstory-kit`"**
+
+Khi AI chạy `git clone` rồi chạy `setup.ps1`, script sẽ **tự động**:
+1. Tải & giải nén gói `bookstory-assets-v1.zip` (AI models, `deep-filter.exe`, nhạc bản quyền & SFX) từ **Release `v1.0`** của chính repo này thông qua `gh release download` *(tự cài GitHub CLI nếu máy chưa có và mở đăng nhập 1 lần)*.
+2. Cài FFmpeg full (`--enable-whisper`), thư viện Python, toàn bộ font **Be Vietnam Pro & Lora**.
+3. Đặt biến môi trường và gắn sẵn plugin/skill vào **Antigravity, Claude Code và Codex**.
+
+```powershell
+git clone https://github.com/hoangnm1802/bookstory-kit.git
+cd bookstory-kit
+powershell -ExecutionPolicy Bypass -File .\setup.ps1
+```
+
+*(Vì sao tách file nặng sang Releases của cùng repo? GitHub chặn mọi file > 100 MB trong Git commit thường, còn GitHub Releases chứa tới 2 GB/file không tốn quota Git LFS — và `setup.ps1` đã tự nối 2 phần lại thành 1 lệnh cài duy nhất.)*
+
+---
+
 ## 1. Cấu trúc bộ bàn giao gồm 3 phần
 
 | Phần | Nằm ở đâu? | Nội dung |

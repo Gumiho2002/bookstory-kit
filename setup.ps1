@@ -11,6 +11,8 @@ param(
   [string]$Target = "All",
   [string]$AssetsPath = "",
   [string]$AssetsUrl = "",
+  [string]$Repo = "hoangnm1802/bookstory-kit",
+  [string]$ReleaseTag = "v1.0",
   [switch]$SkipWinget
 )
 
@@ -75,41 +77,103 @@ if (Test-Path $FontSrc) {
 
 # 4. External assets (tools + licensed music)
 New-Item -ItemType Directory -Force -Path $AssetsHome | Out-Null
-if (-not $AssetsPath) {
-  $parentDir = Split-Path -Parent $KitRoot
-  $autoZip = Join-Path $parentDir "bookstory-assets-v1.zip"
-  $autoDir = Join-Path $parentDir "BookStory_Assets"
-  if (Test-Path $autoDir) { $AssetsPath = $autoDir }
-  elseif (Test-Path $autoZip) { $AssetsPath = $autoZip }
-}
+$cleanupDownloadedZip = $false
+$alreadyInstalled = (
+  (Test-Path (Join-Path $ToolsDst "deep-filter.exe")) -and
+  (Test-Path (Join-Path $ToolsDst "ggml-large-v3-turbo-q5_0.bin")) -and
+  (Test-Path (Join-Path $MusicDst "File bản quyền nhạc"))
+)
 
-if ($AssetsUrl -and -not $AssetsPath) {
-  $tmpZip = Join-Path $AssetsHome "bookstory-assets-v1.zip"
-  Write-Host "[..] Dang tai assets tu $AssetsUrl ..." -ForegroundColor Cyan
-  Invoke-WebRequest -Uri $AssetsUrl -OutFile $tmpZip -UseBasicParsing
-  $AssetsPath = $tmpZip
-}
-
-if ($AssetsPath -and (Test-Path $AssetsPath)) {
-  if ((Get-Item $AssetsPath).PSIsContainer) {
-    Write-Host "[..] Dang chep BookStory_Assets tu $AssetsPath ..." -ForegroundColor Cyan
-    if (Test-Path (Join-Path $AssetsPath "tools")) {
-      New-Item -ItemType Directory -Force -Path $ToolsDst | Out-Null
-      Copy-Item -Path (Join-Path $AssetsPath "tools\*") -Destination $ToolsDst -Recurse -Force
-    }
-    if (Test-Path (Join-Path $AssetsPath "music")) {
-      New-Item -ItemType Directory -Force -Path $MusicDst | Out-Null
-      Copy-Item -Path (Join-Path $AssetsPath "music\*") -Destination $MusicDst -Recurse -Force
-    }
-  } elseif ($AssetsPath.ToLower().EndsWith(".zip")) {
-    Write-Host "[..] Dang giai nen $AssetsPath vao $AssetsHome (bang Python zipfile)..." -ForegroundColor Cyan
-    & python -c "import zipfile, sys; zf=zipfile.ZipFile(sys.argv[1]); zf.extractall(sys.argv[2]); print('Extracted', len(zf.namelist()), 'entries')" $AssetsPath $AssetsHome
-    if ($LASTEXITCODE -ne 0) { throw "Giai nen assets that bai." }
-  }
-  Write-Host "[OK] Da san sang tools & nhac tai $AssetsHome" -ForegroundColor Green
+if ($alreadyInstalled -and -not $AssetsPath -and -not $AssetsUrl) {
+  Write-Host "[OK] Da co san tools & nhac tai $AssetsHome (bo qua buoc tai)." -ForegroundColor Green
 } else {
-  Write-Host "[!] Chua tim thay BookStory_Assets / bookstory-assets-v1.zip." -ForegroundColor Yellow
-  Write-Host "    Tai tu GitHub Releases hoac Google Drive roi chay lai voi -AssetsPath <duong-dan>." -ForegroundColor Yellow
+  if (-not $AssetsPath) {
+    $parentDir = Split-Path -Parent $KitRoot
+    $autoZip = Join-Path $parentDir "bookstory-assets-v1.zip"
+    $autoDir = Join-Path $parentDir "BookStory_Assets"
+    if (Test-Path $autoDir) { $AssetsPath = $autoDir }
+    elseif (Test-Path $autoZip) { $AssetsPath = $autoZip }
+  }
+
+  if ($AssetsUrl -and -not $AssetsPath) {
+    $tmpZip = Join-Path $AssetsHome "bookstory-assets-v1.zip"
+    Write-Host "[..] Dang tai assets tu $AssetsUrl ..." -ForegroundColor Cyan
+    Invoke-WebRequest -Uri $AssetsUrl -OutFile $tmpZip -UseBasicParsing
+    $AssetsPath = $tmpZip
+    $cleanupDownloadedZip = $true
+  }
+
+  if (-not $AssetsPath -and $Repo) {
+    $ghCmd = Get-Command gh -ErrorAction SilentlyContinue
+    $ghExe = if ($ghCmd) { $ghCmd.Source } elseif (Test-Path "C:\Program Files\GitHub CLI\gh.exe") { "C:\Program Files\GitHub CLI\gh.exe" } else { "" }
+    if (-not $ghExe -and -not $SkipWinget -and (Get-Command winget -ErrorAction SilentlyContinue)) {
+      Write-Host "[..] Dang cai GitHub CLI (gh) de tu dong tai assets tu Release $ReleaseTag..." -ForegroundColor Cyan
+      winget install --id GitHub.cli -e --accept-source-agreements --accept-package-agreements
+      $env:Path = [System.Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [System.Environment]::GetEnvironmentVariable("Path","User")
+      $ghCmd = Get-Command gh -ErrorAction SilentlyContinue
+      $ghExe = if ($ghCmd) { $ghCmd.Source } elseif (Test-Path "C:\Program Files\GitHub CLI\gh.exe") { "C:\Program Files\GitHub CLI\gh.exe" } else { "" }
+    }
+
+    if ($ghExe) {
+      $prevPref = $ErrorActionPreference
+      $ErrorActionPreference = "Continue"
+      & $ghExe auth status 2>$null | Out-Null
+      $ghAuthed = ($LASTEXITCODE -eq 0)
+      $ErrorActionPreference = $prevPref
+      if (-not $ghAuthed) {
+        Write-Host "[..] Dang mo dang nhap GitHub CLI de tai Release $ReleaseTag tu repo $Repo..." -ForegroundColor Yellow
+        & $ghExe auth login --hostname github.com --git-protocol https --web
+        if ($LASTEXITCODE -ne 0) { throw "Dang nhap GitHub CLI that bai." }
+      }
+      Write-Host "[..] Dang tu dong tai bookstory-assets-v1.zip tu $Repo (Release $ReleaseTag)..." -ForegroundColor Cyan
+      & $ghExe release download $ReleaseTag -R $Repo -p "bookstory-assets-v1.zip" -D $AssetsHome --clobber
+      if ($LASTEXITCODE -eq 0 -and (Test-Path (Join-Path $AssetsHome "bookstory-assets-v1.zip"))) {
+        $AssetsPath = Join-Path $AssetsHome "bookstory-assets-v1.zip"
+        $cleanupDownloadedZip = $true
+      } else {
+        Write-Host "[!] gh release download khong thanh cong. Kiem tra quyen truy cap repo $Repo va tag $ReleaseTag." -ForegroundColor Yellow
+      }
+    } else {
+      $directUrl = "https://github.com/$Repo/releases/download/$ReleaseTag/bookstory-assets-v1.zip"
+      $tmpZip = Join-Path $AssetsHome "bookstory-assets-v1.zip"
+      Write-Host "[..] Thu tai truc tiep tu $directUrl ..." -ForegroundColor Cyan
+      try {
+        Invoke-WebRequest -Uri $directUrl -OutFile $tmpZip -UseBasicParsing
+        if (Test-Path $tmpZip) {
+          $AssetsPath = $tmpZip
+          $cleanupDownloadedZip = $true
+        }
+      } catch {
+        Write-Host "[!] Khong tai truc tiep duoc (repo Private can cai GitHub CLI: winget install GitHub.cli)." -ForegroundColor Yellow
+      }
+    }
+  }
+
+  if ($AssetsPath -and (Test-Path $AssetsPath)) {
+    if ((Get-Item $AssetsPath).PSIsContainer) {
+      Write-Host "[..] Dang chep BookStory_Assets tu $AssetsPath ..." -ForegroundColor Cyan
+      if (Test-Path (Join-Path $AssetsPath "tools")) {
+        New-Item -ItemType Directory -Force -Path $ToolsDst | Out-Null
+        Copy-Item -Path (Join-Path $AssetsPath "tools\*") -Destination $ToolsDst -Recurse -Force
+      }
+      if (Test-Path (Join-Path $AssetsPath "music")) {
+        New-Item -ItemType Directory -Force -Path $MusicDst | Out-Null
+        Copy-Item -Path (Join-Path $AssetsPath "music\*") -Destination $MusicDst -Recurse -Force
+      }
+    } elseif ($AssetsPath.ToLower().EndsWith(".zip")) {
+      Write-Host "[..] Dang giai nen $AssetsPath vao $AssetsHome (bang Python zipfile)..." -ForegroundColor Cyan
+      & python -c "import zipfile, sys; zf=zipfile.ZipFile(sys.argv[1]); zf.extractall(sys.argv[2]); print('Extracted', len(zf.namelist()), 'entries')" $AssetsPath $AssetsHome
+      if ($LASTEXITCODE -ne 0) { throw "Giai nen assets that bai." }
+      if ($cleanupDownloadedZip) {
+        Remove-Item -Path $AssetsPath -Force -ErrorAction SilentlyContinue
+        Write-Host "[OK] Da xoa file zip tam sau khi giai nen de tiet kiem 719 MB." -ForegroundColor Green
+      }
+    }
+    Write-Host "[OK] Da san sang tools & nhac tai $AssetsHome" -ForegroundColor Green
+  } else {
+    Write-Host "[!] Chua tai duoc BookStory_Assets / bookstory-assets-v1.zip." -ForegroundColor Yellow
+    Write-Host "    Cai GitHub CLI (winget install GitHub.cli) roi chay lai .\setup.ps1, hoac truyen -AssetsPath <duong-dan>." -ForegroundColor Yellow
+  }
 }
 
 # 5. Copy plugin / skill to selected AI tools

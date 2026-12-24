@@ -4,6 +4,12 @@ Bộ công cụ và quy chuẩn sản xuất podcast 2 máy quay **BookStory (Al
 
 Tương thích với **mọi công cụ AI coding/agent**: Antigravity, Claude Code, Claude.ai/Desktop (qua `tram_chay.py`), OpenAI Codex, Cursor, Windsurf, Gemini CLI.
 
+## Cài đặt tự động khi người dùng đưa 1 link repo
+Khi người dùng yêu cầu cài từ `https://github.com/hoangnm1802/bookstory-kit`:
+1. Clone repo (hoặc dùng thư mục hiện tại nếu đã clone): `git clone https://github.com/hoangnm1802/bookstory-kit.git`
+2. Chạy `powershell -ExecutionPolicy Bypass -File .\setup.ps1` — script sẽ tự cài FFmpeg full (`--enable-whisper`), thư viện Python, font Be Vietnam Pro & Lora, **tự tải & giải nén `bookstory-assets-v1.zip` từ Release `v1.0` của `hoangnm1802/bookstory-kit`** qua `gh release download` (vào `%USERPROFILE%\.bookstory\`), đặt biến môi trường và gắn plugin/skill cho Antigravity, Claude Code, Codex.
+3. Không yêu cầu người dùng tự đi tải file Release thủ công (trừ khi họ muốn dùng file local qua `-AssetsPath`).
+
 ## Nguồn quy chuẩn duy nhất (Đọc trước khi làm)
 1. **Quy trình chính (v3.6):** [`skills/bookstory-podcast-editor/SKILL.md`](skills/bookstory-podcast-editor/SKILL.md)
 2. **Tài liệu bắt buộc trong `skills/bookstory-podcast-editor/references/`:**
