@@ -1,0 +1,42 @@
+{
+  "_ghi_chu": "Mau Thumbnail YouTube chuan BookStory (Option 3: Ky Uc / Ke Chuyen Tu Lieu). Chay: python scripts/build_thumbnail.py --config <file.json> [--mode closeup|fullbody|both]",
+  "out_closeup": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\Ban thu\\Thumbnails\\Thumb_Opt3_DiemHang_Final.png",
+  "out_fullbody": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\Ban thu\\Thumbnails\\Thumb_Opt3_DiemHang_FullBody.png",
+  "qa_sheet": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\Ban thu\\Thumbnails\\Thumb_Opt3_QA.png",
+  "duration_label": "16:32",
+  "portrait": {
+    "src": "<PATH_TO_GUEST_PORTRAIT_JPG_OR_PNG>"
+  },
+  "closeup": {
+    "crop_box": [0.0, 0.11, 0.88, 0.90],
+    "right_zone_frac": 0.64,
+    "focus": [0.45, 0.39],
+    "zoom": 1.02
+  },
+  "fullbody": {
+    "crop_box": [0.0, 0.09, 1.0, 1.0],
+    "watermark_inpaint_box": [0.0, 0.91, 0.24, 1.0],
+    "watermark_luma": 105,
+    "right_zone_frac": 0.64
+  },
+  "polaroid": {
+    "src": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\Tư liệu chị Diễm Hằng\\Phim chị Diễm Hằng\\Nhật Ký Vàng Anh.jpg",
+    "caption": "Ký ức màn ảnh nhỏ 8X–9X",
+    "focus": [0.5, 0.38],
+    "angle_deg": 6.5,
+    "w": 540,
+    "h": 368,
+    "x": 740,
+    "y": 845
+  },
+  "text": {
+    "line1": "TỪ \"VÀNG ANH\"",
+    "line2_red_box": "ĐẾN TÁC GIẢ",
+    "line3": "TIỂU THUYẾT 8X",
+    "subtitle_lines": [
+      "5 năm lặng lẽ ghi âm",
+      "để viết cuốn sách đầu tay"
+    ],
+    "footer": "DIỄM HẰNG  ·  PHẦN 1"
+  }
+}

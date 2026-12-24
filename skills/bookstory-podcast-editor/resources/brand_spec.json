@@ -1,0 +1,413 @@
+{
+ "_doc": "NGUON DUY NHAT cho logo goc tren ben phai, Lower Third, Title Card va mau/phong chu cua cau noi bat. Claude va Antigravity deu doc file nay qua scripts/bookstory_brand.py. KHONG ve lai logo/Lower Third o bat ky script nao khac. Muon doi thiet ke: sua file nay, tang spec_version, chay lai 03_build_brand_gfx.py.",
+ "spec_version": "2026.12.6",
+ "canvas": {
+  "w": 1920,
+  "h": 1080
+ },
+ "fonts": {
+  "_doc": "Be Vietnam Pro bat buoc. Thieu font -> dung lai bao loi, khong thay font khac.",
+  "search_dirs": [
+   "%BOOKSTORY_FONTS%",
+   "C:\\Windows\\Fonts",
+   "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts",
+   "{skill}\\resources\\fonts"
+  ],
+  "bold": "BeVietnamPro-Bold.ttf",
+  "medium": "BeVietnamPro-Medium.ttf",
+  "medium_italic": "BeVietnamPro-MediumItalic.ttf",
+  "semibold": "BeVietnamPro-SemiBold.ttf",
+  "extrabold": "BeVietnamPro-ExtraBold.ttf",
+  "black": "BeVietnamPro-Black.ttf"
+ },
+ "colors": {
+  "_doc": "Gia tri dung nhu ban khach da duyet (Tap 1-2). brand_red = thanh nhan Lower Third / gach Title Card / thanh doc cau noi bat; crimson_text = chu do lon; logo_red = phan do cua logo.",
+  "brand_red": [
+   205,
+   10,
+   8,
+   255
+  ],
+  "crimson_text": [
+   232,
+   24,
+   18,
+   255
+  ],
+  "logo_red": [
+   214,
+   12,
+   10
+  ],
+  "logo_white": [
+   250,
+   250,
+   252
+  ],
+  "white": [
+   249,
+   250,
+   252,
+   255
+  ],
+  "soft": [
+   218,
+   224,
+   232,
+   255
+  ],
+  "soft_highlight": [
+   224,
+   228,
+   235,
+   250
+  ],
+  "panel": [
+   14,
+   15,
+   19,
+   178
+  ],
+  "panel_lt": [
+   14,
+   15,
+   20,
+   212
+  ]
+ },
+ "logo_topright": {
+  "file": "logo_topright.png",
+  "text": "",
+  "logo_h": 44,
+  "font": "bold",
+  "font_size": 22,
+  "pad_x": 22,
+  "pad_y": 13,
+  "gap": 18,
+  "sep_w": 2,
+  "margin_right": 48,
+  "margin_top": 36,
+  "radius": 12,
+  "fill": "panel",
+  "outline": [
+   255,
+   255,
+   255,
+   36
+  ],
+  "sep_color": [
+   255,
+   255,
+   255,
+   95
+  ],
+  "sep_inset": 16,
+  "text_color": "white"
+ },
+ "lower_third": {
+  "files": {
+   "host": "lt_host.png",
+   "guest": "lt_guest.png"
+  },
+  "name_font": "bold",
+  "name_size": 36,
+  "role_font": "medium_italic",
+  "role_size": 23,
+  "pad_l": 34,
+  "pad_r": 34,
+  "pad_v": 20,
+  "name_gap": 12,
+  "line_gap": 7,
+  "margin_side": 64,
+  "margin_bottom": 64,
+  "radius": 10,
+  "fill": "panel_lt",
+  "outline": [
+   255,
+   255,
+   255,
+   32
+  ],
+  "bar_w": 8,
+  "bar_radius": 4,
+  "bar_color": "brand_red",
+  "name_color": "white",
+  "role_color": "soft",
+  "fade_in": 0.28,
+  "fade_out": 0.32,
+  "honorifics": [
+   "Anh",
+   "Chị",
+   "Cô",
+   "Chú",
+   "Bác",
+   "GS.",
+   "PGS.",
+   "TS.",
+   "ThS.",
+   "Nhà văn",
+   "Nhà báo"
+  ]
+ },
+ "title_card": {
+  "file": "bookstory_title_card.png",
+  "logo_h": 195,
+  "logo_y": 360,
+  "bar": [
+   850,
+   588,
+   1070,
+   594
+  ],
+  "bar_radius": 3,
+  "bar_color": "brand_red",
+  "text": "TẬP {ep}  |  Khách mời: {guest}",
+  "font": "medium",
+  "font_size": 34,
+  "text_y": 624,
+  "text_color": "soft"
+ },
+ "highlight": {
+  "_doc": "04b doc phan nay. Vi tri: Khach -> phai, Host -> trai.",
+  "styles": {
+   "white": [
+    "semibold",
+    36,
+    "white",
+    "type"
+   ],
+   "italic": [
+    "medium_italic",
+    32,
+    "soft_highlight",
+    "type"
+   ],
+   "red_big": [
+    "black",
+    52,
+    "crimson_text",
+    "rise"
+   ],
+   "white_big": [
+    "extrabold",
+    48,
+    "white",
+    "rise"
+   ]
+  },
+  "x_right": 1846,
+  "x_left": 74,
+  "y_top": 290,
+  "bar_color": "brand_red",
+  "text_sfx_gain": 1.5
+ },
+ "series": {
+  "_doc": "Do hoa ban 3 video (12/2026). Ve DUY NHAT bang scripts/bookstory_series.py. Trang giay kem + Lora (chu co chan) + dau trang ruy bang do. Khac CEO Today (nen trang tron/den than, Montserrat, so do khong lo, thanh vuong).",
+  "fonts": {
+   "serif_bold": [
+    "Lora-Variable.ttf",
+    700
+   ],
+   "serif_semibold": [
+    "Lora-Variable.ttf",
+    600
+   ],
+   "serif_italic": [
+    "Lora-Italic-Variable.ttf",
+    500
+   ],
+   "serif_bold_italic": [
+    "Lora-Italic-Variable.ttf",
+    700
+   ],
+   "sans_bold": [
+    "BeVietnamPro-Bold.ttf",
+    0
+   ],
+   "sans_semibold": [
+    "BeVietnamPro-SemiBold.ttf",
+    0
+   ],
+   "sans_medium": [
+    "BeVietnamPro-Medium.ttf",
+    0
+   ],
+   "sans_regular": [
+    "BeVietnamPro-Regular.ttf",
+    0
+   ],
+   "sans_light": [
+    "BeVietnamPro-Light.ttf",
+    0
+   ],
+   "sans_extralight": [
+    "BeVietnamPro-ExtraLight.ttf",
+    0
+   ],
+   "sans_italic": [
+    "BeVietnamPro-Italic.ttf",
+    0
+   ],
+   "sans_medium_italic": [
+    "BeVietnamPro-MediumItalic.ttf",
+    0
+   ],
+   "sans_semibold_italic": [
+    "BeVietnamPro-SemiBoldItalic.ttf",
+    0
+   ]
+  },
+  "colors": {
+   "paper": [
+    243,
+    236,
+    223
+   ],
+   "paper_shade": [
+    226,
+    214,
+    194
+   ],
+   "ink": [
+    33,
+    27,
+    23
+   ],
+   "ink_soft": [
+    110,
+    96,
+    84
+   ],
+   "red": [
+    205,
+    10,
+    8
+   ],
+   "cream_text": [
+    250,
+    245,
+    235
+   ],
+   "plate": [
+    252,
+    249,
+    243
+   ]
+  },
+  "logo_bug": {
+   "h": 44,
+   "margin_right": 48,
+   "margin_top": 34,
+   "opacity": 0.97,
+   "shadow": 0.6,
+   "slogan": "Ai cũng có thể làm tác giả.",
+   "slogan_size": 18,
+   "slogan_gap": 6
+  },
+  "lower_third": {
+   "name_size": 38,
+   "role_size": 21,
+   "margin_x": 64,
+   "margin_bottom": 60,
+   "fade_in": 0.9,
+   "fade_out": 0.45,
+   "dur": 6.0,
+   "max_w": 520,
+   "name_font": "sans_bold",
+   "role_font": "sans_regular",
+   "pad_x": 30,
+   "pad_y": 26,
+   "gap": 14
+  },
+  "topic_bar": {
+   "h": 44,
+   "label_font": "sans_bold",
+   "label_size": 14,
+   "label_spacing": 4,
+   "title_font": "sans_medium",
+   "title_size": 22,
+   "pad_x": 24,
+   "gap": 22,
+   "margin_x": 64,
+   "margin_bottom": 52
+  },
+  "note": {
+   "fact_size": 38,
+   "quote_size": 38,
+   "margin_x": 64,
+   "y": 150,
+   "fact_label": null,
+   "max_w": 720,
+   "pad_x": 30,
+   "pad_y": 28,
+   "fact_font": "sans_semibold",
+   "fact_font_light": "sans_semibold",
+   "quote_font": "sans_medium_italic",
+   "author_font": "sans_regular"
+  },
+  "chapter_card": {
+   "x": 170,
+   "label_y": 370,
+   "label_size": 28,
+   "title_y": 560,
+   "title_size": 150,
+   "sub_y": 660,
+   "sub_size": 44,
+   "numeral_size": 640,
+   "dur": 5.0
+  },
+  "ident": {
+   "logo_w": 900,
+   "dock_y": 150,
+   "scroll": [
+    3.3,
+    4.4
+   ],
+   "scroll_px": 700,
+   "x": 170,
+   "label_y": 300,
+   "name_y": 420,
+   "name_size": 92,
+   "photo_x": 1180,
+   "photo_y": 250,
+   "photo_w": 540,
+   "photo_h": 680,
+   "photo_border": 16,
+   "dur": 8.0,
+   "dock_scale": 0.42
+  },
+  "next_card": {
+   "label_y": 340,
+   "title_y": 470,
+   "title_size": 104,
+   "logo_w": 360,
+   "logo_y": 840,
+   "dur": 6.0
+  },
+  "next_label": {
+   "x": 96,
+   "y": 84
+  },
+  "safe_zone": {
+   "_doc": "Vung trong hai ben nguoi noi (khung 1080p, nguoi o giua): chu/the dat trong day de khong de len nguoi.",
+   "left": [
+    64,
+    600
+   ],
+   "right": [
+    1320,
+    1856
+   ],
+   "top": 130,
+   "bottom": 620
+  },
+  "card": {
+   "_doc": "Khoi be cung mau giay Ident + vach do ngan mep tren (12/2026: thay the giay + ruy bang + chu Lora)",
+   "accent_w": 56,
+   "accent_h": 3,
+   "shadow_blur": 22,
+   "shadow_op": 0.32,
+   "shadow_off": 8
+  }
+ }
+}

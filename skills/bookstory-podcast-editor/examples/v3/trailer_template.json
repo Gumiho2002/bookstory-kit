@@ -1,0 +1,70 @@
+{
+  "_ghi_chu": "Mau Trailer gioi thieu tac gia dung chung cho tat ca khach moi BookStory (chay: python scripts/build_guest_trailer.py --trailer <file.json>)",
+  "out_mp4": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\Ban thu\\BookStory_Trailer_DiemHang_Demo.mp4",
+  "qa_sheet": "C:\\Users\\Alpha\\.gemini\\antigravity\\brain\\86ca774e-6b87-401c-84f9-7e25904dc5fd\\scratch\\v1_audit\\trailer_diemhang_qa.png",
+  "hook": {
+    "tag": "BOOKSTORY  ·  KHÁCH MỜI SỐ NÀY",
+    "title": "Tác giả số này là ai?",
+    "dur": 3.0
+  },
+  "clues": [
+    {
+      "tag": "GỢI Ý 01",
+      "text": "Gương mặt quen thuộc của thế hệ *8X–9X* trên màn ảnh nhỏ...",
+      "type": "image",
+      "src": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\Tư liệu chị Diễm Hằng\\Phim chị Diễm Hằng\\Nhật Ký Vàng Anh.jpg",
+      "focus_y": 0.35,
+      "dur": 3.5
+    },
+    {
+      "tag": "GỢI Ý 02",
+      "text": "Người truyền cảm hứng *hội họa* cho hơn *200 bạn nhỏ*...",
+      "type": "image",
+      "src": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\Tư liệu chị Diễm Hằng\\Malena\\Lớp Học.jpg",
+      "focus_y": 0.45,
+      "dur": 3.5
+    },
+    {
+      "tag": "GỢI Ý 03",
+      "text": "Và *5 năm* lặng lẽ ghi âm nhật ký cho *cuốn tiểu thuyết đầu tay*...",
+      "type": "video",
+      "src": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\Tư liệu chị Diễm Hằng\\Video Clip Khác\\Ghi âm của Diễm Hằng.mp4",
+      "ss": 13.5,
+      "dur": 3.5
+    }
+  ],
+  "climax_quote": {
+    "video": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\_render_tmp\\intro\\c1_ghiam_slim.mp4",
+    "audio": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\_render_tmp\\intro\\c1_ghiam_warm.wav",
+    "in": 2.5,
+    "out": 7.0,
+    "lead_text": "Em không lựa chọn là mình sẽ viết...",
+    "lead_t": 0.5,
+    "lead_dur": 1.2,
+    "climax_text": "MÀ LÀ GHI ÂM",
+    "climax_t": 2.6,
+    "voice_db": 1.0
+  },
+  "reveal_ident": {
+    "label": "TÁC GIẢ  ·  KHÁCH MỜI",
+    "name": "Diễm Hằng",
+    "roles": [
+      "Diễn viên, họa sĩ",
+      "Founder Malena's Dream Canvas",
+      "Founder Malena Dreamwear"
+    ],
+    "cta": "ĐÓN XEM TRÊN KÊNH BOOKSTORY",
+    "photo": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\Tư liệu chị Diễm Hằng\\Chân Dung Khách Mời\\Diễn viên Diễm Hằng.jpg",
+    "focus": [0.5, 0.30],
+    "dur": 7.0
+  },
+  "music": {
+    "file": "%BOOKSTORY_MUSIC_DIR%\\cinematic-2026-11-24-08-12-48-utc\\Cinematic\\Cinematic.wav",
+    "ss": 18.0,
+    "base_db": -9.0,
+    "under_voice_db": -16.5,
+    "ident_db": -8.0,
+    "logo_sting": "%BOOKSTORY_MUSIC_DIR%\\logo ceotoday\\logo-2026-11-24-15-04-35-utc_2\\Logo.wav",
+    "logo_db": -6.0
+  }
+}

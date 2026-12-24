@@ -1,0 +1,31 @@
+# Large external assets (upload to GitHub Releases or Google Drive, not Git)
+BookStory_Assets/
+tools/
+music/
+*.zip
+
+# Media & AI models
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.bin
+*.onnx
+*.task
+*.yaml
+
+# Note: keep skill resources (logo, fonts, yunet.onnx for face tracking, brand_spec, outro bed)
+!skills/bookstory-podcast-editor/resources/models/face_detection_yunet_2023mar.onnx
+!skills/bookstory-podcast-editor/resources/outro_music_bed_24s.wav
+!skills/bookstory-podcast-editor/resources/fonts/*.ttf
+
+# Python / OS / temp artifacts
+__pycache__/
+*.py[cod]
+_render_tmp/
+_jobs/
+.DS_Store
+Thumbs.db
+desktop.ini

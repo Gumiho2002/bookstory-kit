@@ -1,0 +1,353 @@
+{
+ "_ghi_chu": "MAU (Tap 1 Phan 1, 14/12/2026). Thay giay master, ten, ghi chu theo tap moi. segments = giay master (may Khach).",
+ "tag": "v1",
+ "out_name": "BOOKSTORY_PHANNGOCMINH_EP01_V1.mp4",
+ "title": "Quyết liệt",
+ "music_dir": "%BOOKSTORY_MUSIC_DIR%",
+ "music": {
+  "logo": "logo ceotoday\\logo-2026-11-24-15-04-35-utc_2\\Logo.wav",
+  "piano": "piano-2026-11-24-03-23-45-utc\\331music_piano_main-01_full.wav",
+  "cinematic": "cinematic-2026-11-24-08-12-48-utc\\Cinematic\\Cinematic.wav",
+  "teaser": "inspiring-2026-08-07-13-59-43-utc\\Magic Inspiration (Teaser).wav"
+ },
+ "stings": {
+  "ident": {
+   "music": "logo",
+   "gain": -3,
+   "bed": {
+    "music": "piano",
+    "ss": 56.6,
+    "at": 4.0,
+    "gain": -9
+   }
+  },
+  "card": {
+   "music": "piano",
+   "ss": 31.0,
+   "gain": -3,
+   "fi": 0.15,
+   "fo": 1.4
+  },
+  "outro_bed": {
+   "music": "cinematic",
+   "under": -26,
+   "up": -10,
+   "tail_pad": 1.0
+  },
+  "bed": {
+   "music": "piano",
+   "ss": 0.0,
+   "under": -42,
+   "gap": -35
+  }
+ },
+ "graphics": {
+  "host": {
+   "name": "Nguyễn Cảnh Bình",
+   "roles": [
+    "CTHĐQT Alpha Books & Omega+"
+   ]
+  },
+  "guest": {
+   "name": "Phan Ngọc Minh",
+   "roles": [
+    "Doanh nhân, họa sĩ",
+    "Founder Secret Gallery Hội An",
+    "Founder Công ty TNHH Kỹ thuật Nhật Minh"
+   ],
+   "ident_name": "Phan Ngọc Minh",
+   "ident_roles": [
+    "Doanh nhân, họa sĩ",
+    "Founder Secret Gallery Hội An",
+    "Founder Công ty TNHH Kỹ thuật Nhật Minh"
+   ]
+  },
+  "card_footer": "BookStory · Phan Ngọc Minh · Phần 1"
+ },
+ "intro": {
+  "mp4": "intro\\intro_v1.mp4",
+  "wav": "intro\\intro_v1.wav",
+  "dur": 30.64
+ },
+ "ident": {
+  "photo": null,
+  "label": "PHẦN 1",
+  "focus": [
+   0.46,
+   0.3
+  ],
+  "photo_cho_chi_Minh": "stills\\G_0640.jpg",
+  "_ghi_chu": "De trong anh khach moi. Khi chi Minh gui anh: chep vao _render_tmp\\stills\\ va dat 'photo' = 'stills\\\\<ten anh>.jpg' roi chay lai gfx --only ident"
+ },
+ "parts": [
+  {
+   "no": 1,
+   "title": "Mở đầu",
+   "bar_sub": "Cuốn sách sắp viết",
+   "card": false,
+   "segments": [
+    [
+     23.36,
+     126.16
+    ],
+    [
+     129.0,
+     258.12
+    ]
+   ],
+   "lower_thirds": [
+    [
+     "host",
+     28.0,
+     34.0
+    ],
+    [
+     "guest",
+     57.4,
+     63.4
+    ]
+   ],
+   "splits": [
+    [
+     255.0,
+     258.12
+    ]
+   ],
+   "exact": [
+    23.36
+   ],
+   "keep_pauses": [
+    [
+     153.7,
+     154.95
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "title": "Quyết liệt",
+   "card": true,
+   "card_sub": "Đi Nhật, làm công nhân, mở công ty khi chưa có khách hàng nào",
+   "bar_sub": "Đi Nhật, kimono, mở công ty",
+   "segments": [
+    [
+     278.72,
+     528.04
+    ],
+    [
+     549.88,
+     716.96
+    ],
+    [
+     723.24,
+     863.76
+    ]
+   ],
+   "notes": [
+    {
+     "kind": "fact",
+     "lines": [
+      "*Gần 5 năm* sống và làm việc",
+      "tại *Nhật Bản*"
+     ],
+     "t": 291.0,
+     "dur": 5.0,
+     "who": "GUEST"
+    },
+    {
+     "kind": "fact",
+     "lines": [
+      "Lập Công ty Nhật Minh năm *2004*",
+      "Làm đại lý Mitsubishi năm *2007*"
+     ],
+     "t": 405.0,
+     "dur": 6.0,
+     "who": "GUEST"
+    },
+    {
+     "kind": "fact",
+     "lines": [
+      "Cuốn sách vẫn *chưa có tên*",
+      "và *chưa viết dòng nào*"
+     ],
+     "t": 451.7,
+     "dur": 6.0,
+     "who": "GUEST"
+    },
+    {
+     "kind": "fact",
+     "lines": [
+      "Alpha Books",
+      "*gần 25 năm* làm sách"
+     ],
+     "t": 476.3,
+     "dur": 5.5,
+     "who": "HOST"
+    },
+    {
+     "kind": "fact",
+     "lines": [
+      "Đi bán hàng từ *năm 8 tuổi*"
+     ],
+     "t": 625.8,
+     "dur": 5.0,
+     "who": "GUEST"
+    },
+    {
+     "kind": "fact",
+     "lines": [
+      "*Giải nhất* thi kimono",
+      "Lên *truyền hình NHK*"
+     ],
+     "t": 777.3,
+     "dur": 6.0,
+     "who": "GUEST"
+    },
+    {
+     "kind": "quote",
+     "lines": [
+      "Cứ làm thôi."
+     ],
+     "t": 805.6,
+     "dur": 5.0,
+     "who": "GUEST"
+    }
+   ],
+   "splits": [
+    [
+     587.72,
+     590.56
+    ]
+   ],
+   "force_cam": [
+    [
+     590.56,
+     604.0,
+     "GUEST"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "title": "Lãng mạn",
+   "card": true,
+   "card_sub": "Từ doanh nhân bước sang nghệ thuật",
+   "bar_sub": "Bước sang nghệ thuật",
+   "segments": [
+    [
+     863.76,
+     896.32
+    ],
+    [
+     898.8,
+     923.48
+    ],
+    [
+     928.84,
+     946.12
+    ],
+    [
+     954.8,
+     1113.36
+    ]
+   ],
+   "notes": [
+    {
+     "kind": "maslow",
+     "lines": [
+      "Sinh lý",
+      "An toàn",
+      "Xã hội",
+      "Được tôn trọng",
+      "Tự thể hiện"
+     ],
+     "t": 1020.0,
+     "dur": 7.0,
+     "who": "GUEST",
+     "y": 200
+    },
+    {
+     "kind": "fact",
+     "lines": [
+      "Họa sĩ *Trần Lưu Hậu*",
+      "(1928–2020)"
+     ],
+     "t": 992.3,
+     "dur": 5.5,
+     "who": "GUEST"
+    }
+   ],
+   "keep_pauses": [
+    [
+     908.5,
+     909.15
+    ],
+    [
+     1065.5,
+     1066.3
+    ]
+   ]
+  }
+ ],
+ "end_card": {
+  "label": "PHẦN TIẾP THEO",
+  "title": "Hai cuộc đời, ba bức tranh",
+  "dur": 6.0
+ },
+ "tighten": {
+  "on": true,
+  "pause_min": 1.0,
+  "keep": 0.3,
+  "filler_min": 0.6,
+  "keep_filler": 0.08,
+  "thr_db": 9.0,
+  "filler_pct": 8,
+  "min_piece": 2.5
+ },
+ "rx_pool": {
+  "_ghi_chu": "Canh nguoi nghe duoc phep (anh Binh nhin ve phia khach, dau dung yen, khong cui/ngoanh) - loc tu tu the dau camera C0002, 14/12 (da doi sang giay master: C0002 + 8.367 s)",
+  "HOST": [
+   [
+    70.87,
+    80.37
+   ],
+   [
+    131.37,
+    135.87
+   ],
+   [
+    275.37,
+    278.87
+   ],
+   [
+    "...",
+    "(tu dong tao tu 14_face_track / pose, xem SKILL.md)"
+   ]
+  ]
+ },
+ "outro_old": {
+  "segments": [
+   [
+    1227.0,
+    1233.44
+   ],
+   [
+    1842.32,
+    1852.92
+   ]
+  ],
+  "label": "PHẦN TIẾP THEO",
+  "title": "Hai cuộc đời, ba bức tranh"
+ },
+ "outro_file": {
+  "mp4": "intro\\outro_v1.mp4",
+  "wav": "intro\\outro_v1.wav",
+  "dur": 12.04,
+  "tail": {
+   "music": "cinematic",
+   "ss": 157.3,
+   "gain": -14,
+   "fo": 2.5
+  }
+ }
+}

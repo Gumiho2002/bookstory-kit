@@ -1,0 +1,137 @@
+{
+ "name": "intro_v1",
+ "_ghi_chu": "Phan 1 intro (14/12, do diem cat bang Whisper): 8 tuoi tu 'thoi bao cap', NHK cat ngay sau 'NHK', cong ty den 'nhan vien'.",
+ "music": {
+  "file": "%BOOKSTORY_MUSIC_DIR%\\inspiring-2026-08-07-13-59-43-utc\\Magic Inspiration (Teaser).wav",
+  "end_at": 53.0,
+  "start_min": 12.0,
+  "splice_at": 36.0,
+  "level": -14,
+  "fade_in": 0.0
+ },
+ "text_sfx_gain": 1.5,
+ "cuts": [
+  {
+   "name": "c1_8tuoi",
+   "zone": "left",
+   "lines": [
+    {
+     "text": "thời bao cấp",
+     "style": "italic",
+     "t": 8.5
+    },
+    {
+     "text": "tôi đã đi bán hàng",
+     "style": "white",
+     "t": 11.5
+    },
+    {
+     "text": "TỪ NĂM 8 TUỔI",
+     "style": "red_big",
+     "t": 14.2
+    }
+   ],
+   "in": 8.46,
+   "out": 15.5
+  },
+  {
+   "name": "c2_kimono",
+   "zone": "right",
+   "bar": true,
+   "lines": [
+    {
+     "text": "Cuối cùng cũng được đi thi",
+     "style": "white",
+     "t": 1.3
+    },
+    {
+     "text": "GIẢI NHẤT",
+     "style": "red_big",
+     "t": 3.05
+    },
+    {
+     "text": "được lên truyền hình NHK",
+     "style": "italic",
+     "t": 7.3
+    }
+   ],
+   "in": 0.3,
+   "out": 9.15
+  },
+  {
+   "name": "c3_congty",
+   "zone": "left",
+   "lines": [
+    {
+     "text": "Mở công ty ra",
+     "style": "white",
+     "t": 0.45
+    },
+    {
+     "text": "KHÔNG KHÁCH HÀNG",
+     "style": "white_big",
+     "t": 2.1
+    },
+    {
+     "text": "không có nhân viên",
+     "style": "italic",
+     "t": 3.0
+    }
+   ],
+   "in": 0.25,
+   "out": 3.66
+  },
+  {
+   "name": "c4_tranluuhau",
+   "zone": "right",
+   "bar": true,
+   "lines": [
+    {
+     "text": "Nói thật, tôi không biết",
+     "style": "white",
+     "t": 0.75
+    },
+    {
+     "text": "TRẦN LƯU HẬU",
+     "style": "red_big",
+     "t": 1.65
+    },
+    {
+     "text": "là ai...",
+     "style": "italic",
+     "t": 2.3
+    },
+    {
+     "text": "lặng lẽ cầm điện thoại đi ra ngoài",
+     "style": "italic",
+     "t": 3.8
+    }
+   ],
+   "in": 0.55,
+   "out": 7.2
+  },
+  {
+   "name": "c5_quyetliet",
+   "zone": "bottom",
+   "lines": [
+    {
+     "text": "Anh muốn nghe về...",
+     "style": "climax_white",
+     "t": 0.5,
+     "dur": 0.7
+    },
+    {
+     "text": "QUYẾT LIỆT HAY LÃNG MẠN?",
+     "style": "climax",
+     "t": 1.3,
+     "underline": true
+    }
+   ],
+   "in": 0.3,
+   "out": 2.55,
+   "bar": false
+  }
+ ],
+ "zone_max_w": 520,
+ "max_gap": 0.15
+}

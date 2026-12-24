@@ -1,0 +1,82 @@
+{
+  "episode_number": 2,
+  "episode_dir": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2",
+  "intro_dur": 23.12,
+  "master_audio_camera": "C0001.MP4",
+  "secondary_cameras": [
+    {
+      "file": "C0002.MP4",
+      "audio_pan": "pan=mono|c0=c0",
+      "approx_offset_sec": 0.0,
+      "search_window_sec": 240.0
+    }
+  ],
+  "host": {
+    "polite_name": "Anh Nguyễn Cảnh Bình",
+    "title_lines": [
+      "CTHĐQT Alpha Books và Omega+"
+    ],
+    "grade": "male",
+    "lt_align": "right",
+    "default_crop_expr": "crop=2544:1432:808:72",
+    "default_split_crop_expr": "crop=1620:1824:1270:36",
+    "crop_rules": [
+      {
+        "camera_file": "C0002.MP4",
+        "min_t": 0.0,
+        "crop": "crop=2544:1432:808:72"
+      },
+      {
+        "camera_file": "C0002.MP4",
+        "min_t": 3340.0,
+        "crop": "crop=2368:1332:900:184"
+      },
+      {
+        "camera_file": "C0003.MP4",
+        "min_t": 0.0,
+        "crop": "crop=2240:1260:950:300"
+      }
+    ],
+    "split_crop_rules": [
+      {
+        "camera_file": "C0002.MP4",
+        "min_t": 0.0,
+        "crop": "crop=1620:1824:1270:36"
+      },
+      {
+        "camera_file": "C0002.MP4",
+        "min_t": 3340.0,
+        "crop": "crop=1580:1778:1310:120"
+      },
+      {
+        "camera_file": "C0003.MP4",
+        "min_t": 0.0,
+        "crop": "crop=1580:1778:1310:195"
+      }
+    ]
+  },
+  "guest": {
+    "polite_name": "Chị <Họ Tên Khách Mời>",
+    "title_lines": [
+      "<Chức vụ dòng 1>",
+      "<Chức vụ dòng 2 (nếu có)>"
+    ],
+    "grade": "female",
+    "lt_align": "right",
+    "camera_file": "C0001.MP4",
+    "crop_expr": "crop=2464:1386:560:210",
+    "split_crop_expr": "crop=1554:1756:924:156",
+    "crop_rules": [
+      {
+        "camera_file": "C0001.MP4",
+        "min_t": 3350.0,
+        "crop": "crop=3840:2160:0:0"
+      }
+    ]
+  },
+  "wide": null,
+  "_wide": "Tuy chon: may goc rong quay CUNG luc voi buoi noi chuyen (khong phai canh giua quay sau buoi). Vi du: {\"camera_file\": \"C0003.MP4\", \"crop\": \"crop=3840:2160:0:0\", \"grade\": \"male\"} va THEM file do vao secondary_cameras de 01 dong bo. Co may nay thi doan noi qua lai nhanh dung goc rong, khong co thi chia doi.",
+  "intro_mp4": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\_render_tmp\\intro\\BookStory_Tap2_Intro_Demo.mp4",
+  "intro_wav": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\_render_tmp\\intro\\intro_master.wav",
+  "_huong_dan_tap2": "Tap 2: may Host doi file giua buoi (C0004 -> C0005, ho 37 s khong co hinh Host): khai bao ca 2 trong secondary_cameras (approx_offset_sec cua file sau ~ thoi diem bat dau tren master). crop_rules / split_crop_rules theo TUNG camera_file. Khung chuan Tap 2 (4K): Khach crop=2454:1340:640:36, Host crop=2360:1328:1004:80 (C0004) / 1170:110 (C0005) - mat o giua (50%), dinh dau ~5-10%, mat ~33-36%. Khung rong luc tang qua: guest.crop_rules min_t -> crop=3840:2160:0:0."
+}

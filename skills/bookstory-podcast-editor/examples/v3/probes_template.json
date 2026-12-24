@@ -1,0 +1,5 @@
+[
+ {"name": "c1 dau",  "src": "intro/c1_8tuoi_warm.wav", "mode": "start", "at": [8.3, 8.4, 8.5, 8.6], "len": 1.4},
+ {"name": "c2 cuoi", "src": "intro/c2_kimono_warm.wav", "mode": "end",   "at": [9.0, 9.1, 9.2, 9.3], "len": 2.0},
+ {"name": "mo dau Chuong 1", "src": "master",           "mode": "start", "at": [22.8, 23.2, 23.6], "len": 2.2}
+]

@@ -1,0 +1,42 @@
+{
+  "_ghi_chu": "Mau Thumbnail Trailer chuan BookStory (Layout A - GridRow, CHI LAM 1 LAN MOI KHACH MOI). Chay: python scripts/build_thumbnail.py --config examples/v3/thumbnail_trailer_template.json --mode trailer",
+  "out_trailer": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\Ban thu\\Thumbnails\\Thumb_Trailer_DiemHang_Final.png",
+  "qa_sheet": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\Ban thu\\Thumbnails\\Thumb_Trailer_Final_QA.png",
+  "duration_label": "0:25",
+  "portrait": {
+    "src": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\_render_tmp\\stills\\diemhang_thumb_portrait.jpg",
+    "crop_box": [0.0, 0.11, 0.90, 0.89],
+    "focus": [0.47, 0.38],
+    "zoom": 1.03,
+    "tag": "BẬT MÍ TRONG TRAILER"
+  },
+  "text": {
+    "badge": "TRAILER",
+    "kicker": "KHÁCH MỜI SỐ NÀY",
+    "line1": "TÁC GIẢ SỐ NÀY",
+    "line2_red": "LÀ AI?",
+    "hook_pill": "“KHÔNG VIẾT... MÀ LÀ GHI ÂM”",
+    "clues_label": "3 GỢI Ý TRONG TRAILER"
+  },
+  "clues": [
+    {
+      "num": "01",
+      "src": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\Tư liệu chị Diễm Hằng\\Phim chị Diễm Hằng\\Nhật Ký Vàng Anh.jpg",
+      "focus": [0.50, 0.36],
+      "caption": "Màn ảnh nhỏ 8X–9X"
+    },
+    {
+      "num": "02",
+      "src": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\Tư liệu chị Diễm Hằng\\Malena\\Lớp Học.jpg",
+      "focus": [0.50, 0.46],
+      "caption": "200 học sinh hội họa"
+    },
+    {
+      "num": "03",
+      "src": "D:\\Alpha Books\\Footage\\Books Story\\Tập 2\\Tư liệu chị Diễm Hằng\\Video Clip Khác\\Ghi âm của Diễm Hằng.mp4",
+      "ss": 16.0,
+      "focus": [0.62, 0.52],
+      "caption": "5 năm ghi âm nhật ký"
+    }
+  ]
+}

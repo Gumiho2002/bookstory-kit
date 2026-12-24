@@ -1,0 +1,139 @@
+{
+  "_huong_dan": "Dung cho scripts/07_build_edl.py. Moi moc = giay tren file MASTER (tieng goc), bam luoi 0.04 s. Gia tri mau lay tu Tap 2.",
+  "body_start": 18.44,
+  "body_end": 3418.44,
+  "_body": "body_start = dau cau chao cua Host (bo thu mic/hau truong); body_end = het cau chao cuoi (sau do la hau truong -> bo).",
+  "cuts": [
+    [
+      3343.84,
+      3364.96
+    ]
+  ],
+  "_cuts": "Bo ca hinh lan tieng: luc may dang chinh goc/lay net, ekip di vao khung (Tap 2: nguoi mang qua len), nghi giua chung... Diem noi chon dung cho ngat cau (11_frames_sheet --step 1 de tim luc may da dung yen).",
+  "host_only_until": null,
+  "_host_only_until": "null = tu dong: chi Host tren hinh cho toi khi Khach noi cau dau tien (Tap 2: khong chen khach ngoi nhin khi chua duoc gioi thieu).",
+  "force_cam": [
+    [
+      3364.96,
+      3418.44,
+      "GUEST"
+    ]
+  ],
+  "_force_cam": "Ep may cho 1 doan. Tap 2: doan trao qua de nguyen khung giua (may Khach da lia rong) - khong xen can mat. Kem crop_rules cho may Khach (khung rong = crop=3840:2160:0:0 de logo khong de len dau).",
+  "guest_no_rx": [
+    [
+      318,
+      372
+    ]
+  ],
+  "host_no_rx": [],
+  "_no_rx": "Khong dung canh nguoi nghe cua nguoi do trong khoang nay (uong nuoc, chinh micro...). Khach hang thuong bao truoc: 'phut 5,7 khach dang uong nuoc'.",
+  "splits": [
+    [
+      245.0,
+      252.0
+    ],
+    [
+      1538.4,
+      1546.0
+    ],
+    [
+      2079.6,
+      2087.6
+    ],
+    [
+      3211.0,
+      3226.0
+    ],
+    [
+      3320.4,
+      3327.0
+    ]
+  ],
+  "_splits": "Chia doi THU CONG (loi chuc cuoi, doan dac biet) - uu tien hon cau noi bat. Doi dap nhanh / ca hai cung noi da TU DONG (cut_rules).",
+  "lower_thirds": [
+    [
+      "lt_host.png",
+      19.2,
+      25.0
+    ],
+    [
+      "lt_guest.png",
+      57.5,
+      63.5
+    ]
+  ],
+  "_lower_thirds": "Bat dau KHI nguoi do da noi (khong som hon host_only_until).",
+  "highlights": "highlights.json",
+  "rx": {
+    "len": [
+      2.0,
+      2.4
+    ],
+    "reject_ids": []
+  },
+  "_rx": "Sau khi duyet rx_sheet (05 --reactions), ghi rx_id bi loai vao reject_ids roi chay lai 07 (vi tri cac canh khac giu nguyen). Canh bi loai -> tro ve nguoi dang noi, KHONG thay bang kho canh thoi diem khac. Mac dinh 'every' tinh tu cut_rules.max_hold. rx_id >= 100000 = canh chen them de giu nhip (theo vi tri), loai nhu thuong.",
+  "cut_rules": {
+    "max_hold": [
+      15,
+      20
+    ],
+    "jl": {
+      "j_ratio": 0.6,
+      "j_sec": [
+        0.28,
+        0.52
+      ],
+      "l_sec": [
+        0.2,
+        0.4
+      ]
+    },
+    "rapid": {
+      "window": 8.0,
+      "min_turns": 3,
+      "min_turn_sec": 0.6,
+      "min_dur": 3.0
+    },
+    "overlap_split": {
+      "win": 2.0,
+      "min_overlap": 0.8,
+      "min_dur": 2.5
+    },
+    "zoom": {
+      "min_sec": 10.0,
+      "range": [
+        0.05,
+        0.1
+      ],
+      "pivot_y": 0.3
+    },
+    "punch_in": 1.12
+  },
+  "_cut_rules": "Quy tac nhip (12/2026, mac dinh = gia tri tren, co the bo trong). max_hold: khong giu 1 goc qua 15-20 s (chen nguoi nghe that -> chia doi/goc rong 3 s -> punch-in). jl: J-cut 60 % (hinh doi sau tieng 0.28-0.52 s), L-cut 40 % (hinh nguoi moi vao truoc 0.2-0.4 s). rapid: >=3 lan doi nguoi trong 8 s -> goc rong (cfg.wide) hoac chia doi. overlap_split: ca hai cung noi -> chia doi. zoom: canh >= 10 s zoom dan 5 %->10 %, tam o mat (30 % tu tren).",
+  "shake": {
+    "file": "shake_C0002.json",
+    "threshold": 0.3
+  },
+  "_shake": "Tu 10_scan_camera_shake.py. Bo trong neu chan may chac.",
+  "broll": {
+    "src": "C0002.MP4",
+    "crop": "crop=3840:2160:0:0",
+    "windows": [
+      [
+        3536,
+        3556
+      ],
+      [
+        3566,
+        3610
+      ]
+    ],
+    "every_sec": 240,
+    "reject": []
+  },
+  "_broll": "Canh 2 nguoi quay SAU buoi noi chuyen (ekip noi 'lay canh giua de chen'). windows = cac khoang sach (khong uong nuoc, khong cam giay, khong nguoi la) tim bang 11_frames_sheet. 07 tu cat doan theo ai dang noi; 07b dung + tam duyet; doan xau ghi vao reject.",
+  "intro_dur": 21.2,
+  "outro_card_dur": 3.52,
+  "seed": 7
+}

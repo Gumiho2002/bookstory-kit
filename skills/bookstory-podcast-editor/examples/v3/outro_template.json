@@ -1,0 +1,96 @@
+{
+ "name": "outro_v1",
+ "_ghi_chu": "Outro Phan 1 kieu intro: gioi thieu Phan 2 bang 4 cau cua chi Minh, cat theo nhac Cinematic (ket o doan manh cuoi bai). in/out/t = giay tinh tu dau cau (t0 trong intro_cuts.json).",
+ "music": {
+  "file": "%BOOKSTORY_MUSIC_DIR%\\cinematic-2026-11-24-08-12-48-utc\\Cinematic\\Cinematic.wav",
+  "end_at": 157.3,
+  "level": -14,
+  "fade_in": 0.15
+ },
+ "text_sfx_gain": 1.5,
+ "cuts": [
+  {
+   "name": "o1_tudo",
+   "zone": "left",
+   "in": 0.12,
+   "out": 2.85,
+   "lines": [
+    {
+     "text": "Tôi đã được sống",
+     "style": "white",
+     "t": 0.81
+    },
+    {
+     "text": "MỘT CUỘC ĐỜI TỰ DO",
+     "style": "red_big",
+     "t": 1.6
+    }
+   ]
+  },
+  {
+   "name": "o2_haicuocdoi",
+   "zone": "right",
+   "bar": true,
+   "in": 0.55,
+   "out": 1.62,
+   "lines": [
+    {
+     "text": "Được",
+     "style": "white",
+     "t": 0.6
+    },
+    {
+     "text": "HAI CUỘC ĐỜI",
+     "style": "white_big",
+     "t": 0.57
+    }
+   ]
+  },
+  {
+   "name": "o3_xuanbattan",
+   "zone": "left",
+   "in": 0.08,
+   "out": 4.6,
+   "lines": [
+    {
+     "text": "Tôi cứ nói về bức",
+     "style": "italic",
+     "t": 0.1
+    },
+    {
+     "text": "XUÂN BẤT TẬN",
+     "style": "red_big",
+     "t": 1.26
+    },
+    {
+     "text": "đến mức không ngủ được",
+     "style": "italic",
+     "t": 2.65
+    }
+   ]
+  },
+  {
+   "name": "o4_bevedi",
+   "zone": "bottom",
+   "bar": false,
+   "in": 0.24,
+   "out": 3.04,
+   "lines": [
+    {
+     "text": "Thôi đừng có nói nữa...",
+     "style": "climax_white",
+     "t": 0.29,
+     "dur": 0.9
+    },
+    {
+     "text": "HÃY ĐẾN MÀ BÊ NÓ VỀ ĐI!",
+     "style": "climax",
+     "t": 1.51,
+     "underline": true
+    }
+   ]
+  }
+ ],
+ "zone_max_w": 520,
+ "max_gap": 0.15
+}

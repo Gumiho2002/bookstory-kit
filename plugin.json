@@ -1,0 +1,12 @@
+{
+  "name": "bookstory",
+  "displayName": "BookStory Podcast Editor",
+  "version": "3.6.0",
+  "description": "End-to-end two-camera Vietnamese podcast production pipeline for BookStory (Alpha Books / Omega+): 4K Sony HLG to 1080p Rec.709, 3-part format, Intro/Ident/Chapter Cards/Notes/Outro/End Card, Archival inserts, Guest Reveal Trailer, and YouTube Thumbnails.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Dựng tiếp Tập 2 (Diễm Hằng) Phần 3 theo kịch bản và ranh giới mới 43:16 đến 56:58",
+    "Chuẩn bị nguyên liệu và lập kế hoạch dựng Tập 3 BookStory theo Google Sheet kịch bản",
+    "Tạo Trailer giới thiệu khách mời và Thumbnail YouTube (Option 3 & Layout A) cho tập mới"
+  ]
+}
